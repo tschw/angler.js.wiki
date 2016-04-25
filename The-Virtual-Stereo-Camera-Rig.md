@@ -1,5 +1,3 @@
-## The Virtual Stereo Camera Rig ##
-
 This article explains the basics of stereoscopy and the geometry of a virtual stereoscopic camera rig for 3D image synthesis.
 
 The second part of shows how the geometrically interdependent values within this optical system are decoupled to derive reasonable parameters.
