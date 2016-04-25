@@ -4,3 +4,5 @@
 
 [Download Stereo Files](http://tschw.github.io/angler.js/app/examples/more.html)
 
+[[The Virtual Stereo Camera Rig]]
+
