@@ -63,8 +63,8 @@ The moving origin of the viewing volume is a problem. To solve it, we use it as 
 ```
 -- Given:
 --
---    hFov			- horizontal inner FOV		[radians]
---    dFocus		- convergence depth			[scene units]
+--    hFov		- horizontal inner FOV		[radians]
+--    dFocus		- convergence depth		[scene units]
 --
 --    hCamDistance	- horiz. camera distance	[scene units]
 
@@ -108,13 +108,13 @@ When an application does not use the entire screen for 3D output, the fractional
 ```
 -- Given:
 --
---    hFov			- horizontal inner FOV		[radians]
+--    hFov		- horizontal inner FOV		[radians]
 --
 --    eyeDistance	- interpupillary distance	[meters]
 --    oneMeter		- when hFov == hScreenFov	[scene units]
---    hScreenFov	- characterizes the display [radians]
---    screenWidth	- full screen width			[pixels]
---    viewportWidth - part of the screen used	[pixels]
+--    hScreenFov	- characterizes the display	[radians]
+--    screenWidth	- full screen width		[pixels]
+--    viewportWidth - part of the screen used		[pixels]
 --
 
 scale := oneMeter * tan( 0.5 * hFov ) 		* viewportWidth /
