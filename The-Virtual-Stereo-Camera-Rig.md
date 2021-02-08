@@ -1,12 +1,12 @@
 This article explains the basics of stereoscopy and the geometry of a virtual stereoscopic camera rig for 3D image synthesis.
 
-The second part of shows how the geometrically interdependent values within this optical system are decoupled to derive reasonable parameters.
+The second part shows how the geometrically interdependent values within this optical system are decoupled to derive reasonable parameters.
 
 #### Basic setup ####
 
 Letting both eyes of a viewer see two different images from a slightly different perspective can create a perception of depth.
 
-When looking at an object, the brain instructs the eyes to adjust to the distance and matches the two images in respect to that object. In other words; it makes sure the object is perceived sharply and that both of its images from both eyes *converge* in the same (perceived) spot. The eyes also rotate inward during this process. However, as we will see, this effect is unimportant for crafting a working geometrical model and the so called *toe-in* is not discussed in this article.
+When looking at an object, the brain instructs the eyes to adjust to the distance and matches the two images in respect to that object. In other words; it makes sure the object is perceived sharply and that both of its images from both eyes *converge* in the same (perceived) spot. The eyes also rotate inward during this process. However, as we will see, this effect is unimportant for crafting a working geometrical model and the so called *toe-in* is not further discussed in this article.
 
 There are two simple experiments to expose the convergence process:
 
@@ -52,7 +52,7 @@ In order to decouple other parameters we will want to keep the field of view con
 
 ![Naive Convergence Control](https://cloud.githubusercontent.com/assets/3916357/14771684/2eba3e12-0a93-11e6-984f-86a0147399ef.gif)
 
-The animation shows that changing the distance to the convergence plane (marked green) by modifiying the skew also changes the field of view of view (depicted as dashed black lines). The origin of the frustum moves and a near clipping plane within a fixed distance to the cameras (marked yellow) changes its size.
+The animation shows that changing the distance to the convergence plane (marked green) by modifiying the skew also changes the field of view of view (depicted as dashed black lines). The origin of the frustum moves thus the distance to a near clipping plane, which is within a fixed distance in respect to the cameras (marked yellow) changes in respect to the origin of the frustum. 
 
 Similar effects can be observed when changing the horizontal translation of the camera as illustrated below.
 
@@ -101,8 +101,7 @@ For best realism, one would use the same FOV angle for projection, however, sinc
 
 As a consequence of these effects, intentional or not, the screen is no longer a window into another world but in fact also applies some kind of zoom, although its size in the optical system however remains constant. Therefore the scale between scene units and physical units changes with the FOV angle. When this phenomenon is ignored, zooming in can yield parallax by many orders of magnitude too large and zooming out will make the parallax vanishingly small.
 
-Therefore a scale of a scene can only be specified when there is a (known or assumed) physical FOV angle to anchor it to.
-
+A scale of a scene can only be specified when there is a (known or assumed) physical FOV angle to anchor it to.
 When an application does not use the entire screen for 3D output, the fractional amount of the screen must also be considered:
 
 ```
