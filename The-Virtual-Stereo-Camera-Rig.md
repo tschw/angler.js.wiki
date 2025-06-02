@@ -6,7 +6,7 @@ The second part shows how the geometrically interdependent values within this op
 
 Letting both eyes of a viewer see two different images from a slightly different perspective can create a perception of depth.
 
-When looking at an object, the brain instructs the eyes to adjust to the distance and matches the two images in respect to that object. In other words; it makes sure the object is perceived sharply and that both of its images from both eyes *converge* in the same (perceived) spot. The eyes also rotate inward during this process. However, as we will see, this effect is unimportant for crafting a working geometrical model and the so called *toe-in* is not further discussed in this article.
+When looking at an object, the brain instructs the eyes to adjust to the distance and matches the two images in respect to that object. In other words; it makes sure the object is perceived sharply and that both of its images from both eyes *converge* in the same (perceived) spot. The eyes also rotate inward during this process. The cameras can also be turned inward in this fashion as a special effect, in order to steer the spectator's attention, but it is a bad idea to do it permanently, because that would make you cross-eyed and give you simulator sickness. Since your eyes can rotate on their own, it is unimportant for crafting a realistic geometrical model for stereo vision and therefore the so called *toe-in* is no not further discussed in this article.
 
 There are two simple experiments to expose the convergence process:
 
